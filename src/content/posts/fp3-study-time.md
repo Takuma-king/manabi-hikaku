@@ -2,6 +2,7 @@
 title: "FP3級の勉強時間はどれくらい？独学の進め方と試験の基本情報"
 description: "FP3級（3級FP技能検定）の勉強時間の目安（80〜150時間程度が一般的）をもとに、学科・実技の仕組み、独学の進め方と学習計画の立て方を整理します。実施機関による違いもあわせて紹介します。"
 pubDate: 2026-12-02
+updatedDate: 2026-12-02
 draft: false
 tags: ["FP", "資格", "独学", "社会人の学び直し"]
 ---
@@ -92,6 +93,8 @@ FP3級を含む70講座以上が対象で、無料プランで初回動画と初
 
 <a href="https://px.a8.net/svt/ejp?a8mat=4BIH3C+B8US4Y+408S+5YRHE" rel="nofollow"></a>
 <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIH3C+B8US4Y+408S+5YRHE" alt="">
+
+月額制ではなく、FP3級の講座だけを買い切りで受けたい場合は、教材の組み合わせで料金が変わる[資格対策ドットコムの仕組み](/posts/shikaku-taisaku-guide/)も選択肢になります。
 
 ## まとめ
 

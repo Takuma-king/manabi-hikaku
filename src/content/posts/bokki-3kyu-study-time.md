@@ -110,6 +110,8 @@ tags: ["簿記", "資格", "独学", "社会人の学び直し"]
 月額定額で講義動画と問題演習が使い放題になるサービスもあります。
 簿記3級を含む70講座以上が対象で、無料プランで初回動画と初級問題を試せます。
 
+講座ごとの買い切りで受けたい場合は、日商簿記3級の講座がある[資格対策ドットコム](/posts/shikaku-taisaku-guide/)のような金融系eラーニングもあります。
+
 <a href="https://px.a8.net/svt/ejp?a8mat=4BIH3C+B8US4Y+408S+5YRHE" rel="nofollow">【オンスク.JP】</a>
 <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIH3C+B8US4Y+408S+5YRHE" alt="">
 
