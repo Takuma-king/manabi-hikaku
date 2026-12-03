@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PrNotice from '../../components/PrNotice.astro';
+import { categoryClass, categoryIcon, categoryLabel } from '../../lib/category';
+import CategoryIcon from '../../components/CategoryIcon.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
@@ -39,8 +41,15 @@ const related = (await getCollection('posts', ({ data }) => !data.draft))
   updatedDate={post.data.updatedDate}
   breadcrumb={post.data.title}
 >
-  <article>
+  <article class={categoryClass(post.data.tags)}>
     <nav class="breadcrumb"><a href="/">ホーム</a> ＞ {post.data.title}</nav>
+    <div class="eyecatch">
+      <span class="eyecatch-art"><CategoryIcon icon={categoryIcon(post.data.tags)} size={118} /></span>
+      <span class="eyecatch-chip">
+        <CategoryIcon icon={categoryIcon(post.data.tags)} size={15} />
+        {categoryLabel(post.data.tags)}
+      </span>
+    </div>
     <div class="post-head">
       {
         post.data.tags.length > 0 && (

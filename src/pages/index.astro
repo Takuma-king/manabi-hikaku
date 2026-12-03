@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import { categoryClass, categoryIcon } from '../lib/category';
+import CategoryIcon from '../components/CategoryIcon.astro';
 
 const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -17,6 +19,7 @@ const pickups = pickupIds
 
 <Base title="資格・オンライン学習の比較">
   <section class="hero">
+    <span class="hero-art"><CategoryIcon icon="book" size={132} /></span>
     <h1>資格・オンライン学習を、料金と条件で比べます</h1>
     <p>
       資格のサブスク・通信講座、オンライン英会話、スキルスクールを、
@@ -36,7 +39,9 @@ const pickups = pickupIds
         <h2>まず読みたい記事</h2>
         <ul class="post-list">
           {pickups.map((post) => (
-            <li class="post-card">
+            <li class={`post-card ${categoryClass(post.data.tags)}`}>
+              <div class="card-top">
+                <span class="card-icon"><CategoryIcon icon={categoryIcon(post.data.tags)} size={20} /></span>
               {post.data.tags.length > 0 && (
                 <ul class="tag-list">
                   {post.data.tags.slice(0, 3).map((tag) => (
@@ -44,6 +49,7 @@ const pickups = pickupIds
                   ))}
                 </ul>
               )}
+              </div>
               <a class="post-title" href={`/posts/${post.id}/`}>
                 {post.data.title}
               </a>
@@ -64,7 +70,9 @@ const pickups = pickupIds
     ) : (
       <ul class="post-list">
         {posts.map((post) => (
-          <li class="post-card">
+          <li class={`post-card ${categoryClass(post.data.tags)}`}>
+            <div class="card-top">
+              <span class="card-icon"><CategoryIcon icon={categoryIcon(post.data.tags)} size={20} /></span>
             {post.data.tags.length > 0 && (
               <ul class="tag-list">
                 {post.data.tags.slice(0, 3).map((tag) => (
@@ -72,6 +80,7 @@ const pickups = pickupIds
                 ))}
               </ul>
             )}
+            </div>
             <a class="post-title" href={`/posts/${post.id}/`}>
               {post.data.title}
             </a>

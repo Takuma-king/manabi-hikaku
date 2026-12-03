@@ -1,4 +1,7 @@
 ---
+import { getCollection } from 'astro:content';
+import { categoryClass } from '../lib/category';
+
 interface Props {
   title: string;
   description?: string;
@@ -15,6 +18,21 @@ const {
   updatedDate,
   breadcrumb,
 } = Astro.props;
+const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+const sidePickupIds = [
+  'online-eikaiwa-ryokin-hikaku',
+  'bokki-3kyu-study-time',
+  'online-eikaiwa-tsuzukanai',
+];
+const sidePickups = sidePickupIds
+  .map((id) => allPosts.find((p) => p.id === id))
+  .filter((p) => p !== undefined);
+const sideLatest = allPosts.slice(0, 5);
+const sideStudy = allPosts.filter(
+  (p) => p.id.endsWith('study-time') || p.id === 'touroku-hanbai-dokugaku',
+);
 const siteUrl = 'https://manabihikaku.com';
 const canonical = new URL(Astro.url.pathname, siteUrl).href;
 const fullTitle = `${title} | マナビ比較`;
@@ -49,6 +67,9 @@ const jsonLd =
     <title>{title} | マナビ比較</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta property="og:site_name" content="マナビ比較" />
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:type" content={type} />
@@ -95,9 +116,57 @@ const jsonLd =
         </nav>
       </div>
     </header>
-    <main class="page-card">
-      <slot />
-    </main>
+    <div class="layout">
+      <main class="page-card">
+        <slot />
+      </main>
+      <aside class="sidebar">
+        <section class="side-box">
+          <p class="side-title">運営者について</p>
+          <p>
+            マナビ比較 編集部が、資格・オンライン学習・スキル講座を「料金と条件」で比べる情報を発信しています。申し込む前に知りたい注意点も、正直にお伝えします。
+          </p>
+          <a class="side-more" href="/about/">運営者情報を見る</a>
+        </section>
+        <section class="side-box">
+          <p class="side-title">おすすめ記事</p>
+          <ul class="side-list">
+            {
+              sidePickups.map((post) => (
+                <li class={categoryClass(post.data.tags)}>
+                  <a href={`/posts/${post.id}/`}>{post.data.title}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+        <section class="side-box">
+          <p class="side-title">新着記事</p>
+          <ul class="side-list">
+            {
+              sideLatest.map((post) => (
+                <li class={categoryClass(post.data.tags)}>
+                  <a href={`/posts/${post.id}/`}>{post.data.title}</a>
+                  <span class="side-date">{post.data.pubDate.toLocaleDateString('ja-JP')}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+        <section class="side-box">
+          <p class="side-title">勉強時間の記事</p>
+          <ul class="side-list">
+            {
+              sideStudy.map((post) => (
+                <li>
+                  <a href={`/posts/${post.id}/`}>{post.data.title}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+      </aside>
+    </div>
     <footer class="site-footer">
       <p class="footer-logo">マナビ比較</p>
       <p>当サイトの記事にはプロモーション（広告）が含まれます。料金・条件は各公式サイトでご確認ください。</p>
@@ -106,7 +175,7 @@ const jsonLd =
     <style is:global>
       :root {
         color-scheme: light;
-        --bg: #eef7f7;
+        --bg: #eff7f4;
         --card: #ffffff;
         --ink: #223636;
         --muted: #687d7d;
@@ -122,7 +191,7 @@ const jsonLd =
         box-sizing: border-box;
       }
       body {
-        font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+        font-family: 'Hiragino Maru Gothic ProN', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
         font-size: 17px;
         line-height: 1.9;
         letter-spacing: 0.02em;
@@ -130,7 +199,7 @@ const jsonLd =
         background-color: var(--bg);
         background-image:
           radial-gradient(circle at 8% 10%, rgba(86, 194, 180, 0.22) 0, transparent 320px),
-          radial-gradient(circle at 93% 6%, rgba(96, 178, 232, 0.14) 0, transparent 340px),
+          radial-gradient(circle at 93% 6%, rgba(255, 196, 110, 0.18) 0, transparent 340px),
           radial-gradient(circle at 88% 74%, rgba(14, 131, 136, 0.15) 0, transparent 360px),
           radial-gradient(circle at 10% 86%, rgba(127, 209, 200, 0.18) 0, transparent 320px),
           radial-gradient(rgba(14, 131, 136, 0.08) 1.2px, transparent 1.35px);
@@ -169,7 +238,7 @@ const jsonLd =
         box-shadow: 0 1px 10px rgba(14, 131, 136, 0.07);
       }
       .header-inner {
-        max-width: 800px;
+        max-width: 1120px;
         margin: 0 auto;
         display: flex;
         justify-content: space-between;
@@ -194,7 +263,7 @@ const jsonLd =
         justify-content: center;
         width: 2rem;
         height: 2rem;
-        border-radius: 9px;
+        border-radius: 12px;
         background: var(--grad);
         color: #fff;
         font-size: 1.05rem;
@@ -219,9 +288,9 @@ const jsonLd =
         margin: 0 auto;
         background: var(--card);
         border: 1px solid var(--line);
-        border-radius: 18px;
+        border-radius: 24px;
         padding: 2.1rem 2.3rem 2.5rem;
-        box-shadow: 0 6px 24px rgba(14, 131, 136, 0.09);
+        box-shadow: 0 10px 34px rgba(14, 131, 136, 0.1);
       }
       @media (max-width: 640px) {
         body {
@@ -234,16 +303,130 @@ const jsonLd =
         }
         .page-card {
           padding: 1.5rem 1.15rem 1.9rem;
-          border-radius: 14px;
+          border-radius: 18px;
+        }
+      }
+      /* レイアウト（本文＋サイドバー） */
+      .layout {
+        max-width: 1120px;
+        margin: 0 auto;
+        display: flex;
+        gap: 1.6rem;
+        align-items: flex-start;
+        position: relative;
+        z-index: 1;
+      }
+      .layout .page-card {
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: none;
+        margin: 0;
+      }
+      .sidebar {
+        flex: 0 0 300px;
+        width: 300px;
+        display: grid;
+        gap: 1.2rem;
+      }
+      .side-box {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 1.1rem 1.25rem 1.2rem;
+        box-shadow: 0 6px 20px rgba(14, 131, 136, 0.07);
+        font-size: 0.92rem;
+      }
+      .side-title {
+        font-weight: 800;
+        font-size: 1rem;
+        color: var(--ink);
+        margin: 0 0 0.7rem;
+        padding-left: 1.35rem;
+        position: relative;
+      }
+      .side-title::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 0 4px var(--accent-soft);
+      }
+      .side-box p {
+        margin: 0 0 0.6rem;
+        line-height: 1.8;
+      }
+      .side-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 0.6rem;
+      }
+      .side-list li {
+        margin: 0;
+        line-height: 1.55;
+        padding: 0.55rem 0.8rem 0.6rem 1.55rem;
+        position: relative;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--cat-softer, #f6fafa);
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+      .side-list li:hover {
+        border-color: var(--cat2, var(--accent-light));
+        box-shadow: 0 4px 12px rgba(14, 131, 136, 0.1);
+      }
+      .side-list li::before {
+        content: '';
+        position: absolute;
+        left: 0.8rem;
+        top: 1.05em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--cat1, var(--accent-light));
+      }
+      .side-list a {
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+      }
+      .side-list a:hover {
+        color: var(--accent);
+      }
+      .side-date {
+        display: block;
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+      .side-more {
+        font-weight: 700;
+        font-size: 0.88rem;
+      }
+      @media (max-width: 1020px) {
+        .layout {
+          flex-direction: column;
+        }
+        .sidebar {
+          flex: none;
+          width: 100%;
         }
       }
       /* ヒーロー（トップページ） */
       .hero {
         position: relative;
         overflow: hidden;
-        background: var(--grad);
+        background:
+          radial-gradient(rgba(255, 255, 255, 0.16) 1.5px, transparent 1.7px) 0 0 / 22px 22px,
+          linear-gradient(125deg, #0a6e73 0%, #0e8388 32%, #1fa393 64%, #3fbfa8 88%, #4fb6d9 125%);
         color: #fff;
-        border-radius: 14px;
+        border-radius: 22px;
         padding: 2rem 1.8rem 1.8rem;
         margin-bottom: 2rem;
       }
@@ -292,11 +475,24 @@ const jsonLd =
         position: relative;
         z-index: 1;
       }
+      .hero-art {
+        position: absolute;
+        right: 2rem;
+        top: 50%;
+        transform: translateY(-50%) rotate(-6deg);
+        color: rgba(255, 255, 255, 0.35);
+        z-index: 0;
+      }
+      @media (max-width: 860px) {
+        .hero-art {
+          display: none;
+        }
+      }
       .hero-points li {
         background: rgba(255, 255, 255, 0.18);
         border: 1px solid rgba(255, 255, 255, 0.45);
         border-radius: 999px;
-        padding: 0.15rem 0.85rem;
+        padding: 0.28rem 0.95rem;
         font-size: 0.85rem;
         font-weight: 700;
         margin: 0;
@@ -311,10 +507,22 @@ const jsonLd =
         font-size: 1.22rem;
         line-height: 1.6;
         margin: 2.3rem 0 1rem;
-        padding: 0.5rem 0.95rem;
-        background: linear-gradient(90deg, var(--accent-soft), var(--accent-softer));
-        border-left: 5px solid var(--accent);
-        border-radius: 0 9px 9px 0;
+        padding: 0.55rem 1rem 0.55rem 2.35rem;
+        background: linear-gradient(90deg, var(--cat-soft, var(--accent-soft)), var(--cat-softer, var(--accent-softer)));
+        border-radius: 12px;
+        position: relative;
+      }
+      h2::before {
+        content: '';
+        position: absolute;
+        left: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: var(--cat1, var(--accent));
+        box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.55);
       }
       h3 {
         font-size: 1.08rem;
@@ -365,7 +573,7 @@ const jsonLd =
       .toc {
         background: var(--accent-softer);
         border: 1px solid var(--line);
-        border-radius: 10px;
+        border-radius: 16px;
         padding: 1rem 1.3rem 0.6rem;
         margin: 0 0 1.6rem;
       }
@@ -416,7 +624,8 @@ const jsonLd =
       /* 編集部ボックス・シェア */
       .editor-box {
         border: 1px solid var(--line);
-        border-radius: 10px;
+        border-radius: 16px;
+        background: var(--accent-softer);
         padding: 1rem 1.2rem;
         margin: 2.2rem 0 0;
         font-size: 0.9rem;
@@ -488,13 +697,49 @@ const jsonLd =
         margin: 0;
       }
       .tag-list li {
-        background: var(--accent-soft);
-        color: var(--accent-dark);
+        background: var(--cat-soft, var(--accent-soft));
+        color: var(--cat-dark, var(--accent-dark));
         border-radius: 999px;
-        padding: 0.05rem 0.75rem;
+        padding: 0.18rem 0.85rem;
         font-size: 0.8rem;
         font-weight: 700;
         margin: 0;
+      }
+      /* カテゴリ別の色分け（src/lib/category.ts と対応） */
+      .cat-blue {
+        --cat1: #2b6cb0;
+        --cat2: #4aa3e0;
+        --cat-soft: #e7f1fb;
+        --cat-softer: #f4f9fd;
+        --cat-dark: #1d4e79;
+      }
+      .cat-teal {
+        --cat1: #0e8388;
+        --cat2: #56c2b4;
+        --cat-soft: #e8f4f4;
+        --cat-softer: #f3fafa;
+        --cat-dark: #0a6468;
+      }
+      .cat-orange {
+        --cat1: #dd7a1f;
+        --cat2: #f2a950;
+        --cat-soft: #fdf0e0;
+        --cat-softer: #fef8f0;
+        --cat-dark: #9a5410;
+      }
+      .cat-purple {
+        --cat1: #7b4ba8;
+        --cat2: #a678d8;
+        --cat-soft: #f2eafb;
+        --cat-softer: #faf6fd;
+        --cat-dark: #553377;
+      }
+      .cat-pink {
+        --cat1: #d14d7e;
+        --cat2: #e87fa5;
+        --cat-soft: #fbe9f0;
+        --cat-softer: #fdf3f7;
+        --cat-dark: #93355a;
       }
       .post-date {
         font-size: 0.85rem;
@@ -518,7 +763,7 @@ const jsonLd =
       }
       /* フッター */
       .site-footer {
-        max-width: 800px;
+        max-width: 1120px;
         margin: 2.2rem auto 0;
         text-align: center;
         font-size: 0.85rem;
@@ -544,7 +789,7 @@ const jsonLd =
       .post-card {
         position: relative;
         border: 1px solid var(--line);
-        border-radius: 13px;
+        border-radius: 18px;
         padding: 1.15rem 1.35rem 1.05rem;
         background: #fff;
         overflow: hidden;
@@ -557,11 +802,11 @@ const jsonLd =
         left: 0;
         right: 0;
         height: 5px;
-        background: var(--grad);
+        background: linear-gradient(90deg, var(--cat1, var(--accent)), var(--cat2, var(--accent-light)));
       }
       .post-card:hover {
-        border-color: var(--accent-light);
-        box-shadow: 0 8px 20px rgba(14, 131, 136, 0.14);
+        border-color: var(--cat2, var(--accent-light));
+        box-shadow: 0 10px 26px rgba(14, 131, 136, 0.13);
         transform: translateY(-2px);
       }
       .post-card .post-title {
@@ -584,6 +829,77 @@ const jsonLd =
       }
       .post-card .tag-list {
         margin-bottom: 0.35rem;
+      }
+      /* カードのアイコンタイル */
+      .card-top {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.7rem;
+      }
+      .card-icon {
+        flex: 0 0 auto;
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        background: var(--cat-soft, var(--accent-soft));
+        color: var(--cat1, var(--accent));
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .card-top .tag-list {
+        padding-top: 0.45rem;
+      }
+      /* 記事のアイキャッチ帯 */
+      .eyecatch {
+        position: relative;
+        overflow: hidden;
+        border-radius: 18px;
+        height: 118px;
+        margin-bottom: 1.5rem;
+        background: linear-gradient(120deg, var(--cat1, var(--accent)), var(--cat2, var(--accent-light)));
+      }
+      .eyecatch::before,
+      .eyecatch::after {
+        content: '';
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.14);
+      }
+      .eyecatch::before {
+        width: 150px;
+        height: 150px;
+        left: -40px;
+        top: -70px;
+      }
+      .eyecatch::after {
+        width: 90px;
+        height: 90px;
+        left: 130px;
+        bottom: -50px;
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .eyecatch-art {
+        position: absolute;
+        right: 1.6rem;
+        top: 50%;
+        transform: translateY(-50%) rotate(-6deg);
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .eyecatch-chip {
+        position: absolute;
+        left: 1.2rem;
+        bottom: 1rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        background: rgba(255, 255, 255, 0.92);
+        color: var(--cat-dark, var(--accent-dark));
+        font-weight: 800;
+        font-size: 0.85rem;
+        border-radius: 999px;
+        padding: 0.32rem 0.9rem;
+        z-index: 1;
       }
     </style>
   </body>
