@@ -2,6 +2,7 @@
 title: 'SNS運用を独学で学ぶには｜始める順番と、独学が弱いところ'
 description: 'SNS運用を独学で学ぶ進め方を整理します。基礎知識、自分のアカウントでの実践、数字の見方という順番と、独学で身につく部分・弱い部分、スクールを検討する場面です。'
 pubDate: 2026-12-04
+updatedDate: 2026-12-05
 draft: false
 tags: ['SNS運用', 'SNS']
 ---
@@ -51,6 +52,10 @@ SNS運用は、実践なしでは身につきません。学んだ型を使っ�
 - 学ぶ順番を決めてもらったほうが続けられそう
 
 SNSスクールの例としては、目的別のコースを持つSONOMAMAがあります。内容や申し込み前の確認点は、[SONOMAMAの紹介記事](/posts/sonomama-guide/)で整理しています。
+
+同じくSNSスクールで、「3ヶ月でSNSを仕事にする」と掲げるSAKIYOMIスクールの公式サイトはこちらです。
+
+<a href="https://t.afi-b.com/visit.php?a=v16972P-s541010G&p=T843839D" rel="nofollow">SAKIYOMI</a><img src="https://t.afi-b.com/lead/v16972P/T843839D/s541010G" width="1" height="1" style="border:none;" />
 
 なお、SNSの学びは動画編集と組み合わせると仕事の幅が広がります。[クリエイターズジャパンの紹介記事](/posts/creators-japan-guide/)もあわせてご覧ください。
 
