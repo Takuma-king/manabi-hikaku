@@ -1,8 +1,8 @@
 ---
-title: "SONOMAMAの特徴｜SNSを仕事にするためのオンラインスクール"
+title: "SONOMAMAの特徴と料金｜SNSスクールの3コースと無料カウンセリングの内容"
 description: "SNSスクールSONOMAMAの特徴、3つのコース、無料カウンセリングの位置づけを整理します。料金が公式サイトに掲載されていない点など、申し込み前に必ず確認したい注意点もあわせてまとめました。"
 pubDate: 2026-11-24
-updatedDate: 2026-12-04
+updatedDate: 2026-12-16
 draft: false
 tags: ["SNSスクール", "SONOMAMA", "副業", "SNS運用"]
 ---
