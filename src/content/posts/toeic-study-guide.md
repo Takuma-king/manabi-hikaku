@@ -2,6 +2,7 @@
 title: 'TOEICの勉強法を社会人向けに整理｜現在地の測り方とパート別の進め方'
 description: '社会人がTOEIC L&Rでスコアを上げるための進め方を整理します。テストの形式と受験料、現在地の測り方、目標スコアと勉強時間の目安、パート別の対策の配分です。'
 pubDate: 2026-12-04
+updatedDate: 2026-12-17
 draft: false
 tags: ['TOEIC', '英語学習']
 ---
@@ -57,6 +58,12 @@ IIBCは勉強時間の公式な目安を出していません。一般的には�
 独学の中心は、公式問題集と単語帳です。ただし、スキマ時間にスマホで進めたい場合は、アプリ型のサービスも選択肢になります。
 
 たとえばスタディサプリENGLISHにはTOEIC L&Rの対策コースがあります。サービス自体の内容は、[スタディサプリENGLISHの紹介記事](/posts/studysapuri-english-guide/)で整理しています。
+
+TOEIC対策コースの料金は、ベーシックプランで月額3,278円（税込）です。6か月パックは18,348円、12か月パックは32,736円で、入会金はかかりません。
+初回は7日間の無料体験があり、期間中に解約すれば料金は発生しません。無料体験が終わると自動で課金が始まるため、続けない場合は期間中に解約手続きが必要です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIND9+3OROOI+3AQG+BWVTE" rel="nofollow">スタディサプリ ENGLISH</a>
+<img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIND9+3OROOI+3AQG+BWVTE" alt="">
 
 アプリが続くかどうかは使い方次第でもあります。[英語学習アプリを続けるコツ](/posts/eigo-app-tsuzukeru/)もあわせてご覧ください。
 
