@@ -2,7 +2,7 @@
 title: "ITパスポートの勉強時間は？社会人の学習計画の立て方"
 description: "ITパスポートの取得を目指す社会人向けに、勉強時間の目安と、仕事と両立するための学習計画の立て方を整理します。試験の基本情報と、分野別の「足切り」への注意点もあわせて紹介します。"
 pubDate: 2026-11-18
-updatedDate: 2026-12-02
+updatedDate: 2026-12-17
 draft: false
 tags: ["ITパスポート", "資格", "勉強時間", "社会人の学び直し"]
 ---
@@ -111,6 +111,8 @@ ITパスポートを含む70講座以上が対象で、無料プランで初回�
 
 <a href="https://px.a8.net/svt/ejp?a8mat=4BIH3C+B8US4Y+408S+5YRHE" rel="nofollow">【オンスク.JP】</a>
 <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIH3C+B8US4Y+408S+5YRHE" alt="">
+
+講座単体で申し込む形では、学研の「Shikaku Pass」にもITパスポート講座（3か月プラン7,194円から）があります。料金と内容は[Shikaku Passのガイド記事](/posts/shikaku-pass-guide/)で整理しています。
 
 ## まとめ
 
