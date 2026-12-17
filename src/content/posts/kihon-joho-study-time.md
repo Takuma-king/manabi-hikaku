@@ -2,6 +2,7 @@
 title: "基本情報技術者の勉強時間はどれくらい？科目A・Bの合格基準と目安"
 description: "基本情報技術者試験の勉強時間の目安を、IT未経験・ITパスポート合格者・実務経験者などの経験別に整理します。科目A・科目Bの形式と合格基準、受験料、CBTの一時休止の注意点も紹介します。"
 pubDate: 2026-12-10
+updatedDate: 2026-12-17
 draft: false
 tags: ["IT", "資格", "勉強時間"]
 ---
@@ -71,6 +72,12 @@ CBTは通年実施のため、自分で受験日を決められます。
 
 こうした状態が続く場合は、講座の利用も選択肢に入ります。
 定額で複数の資格講座を受けられるサービスについては、[資格サブスク比較の記事](/posts/shikaku-subscription-hikaku/)で整理しています。
+
+基本情報技術者については、学研のオンライン講座「Shikaku Pass」にも専用講座があります。
+レクチャー動画70本と過去問演習232問、模試80問が入り、料金と内容は[Shikaku Passのガイド記事](/posts/shikaku-pass-guide/)で整理しています。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BISV4+13AMPE+373C+TRVYQ" rel="nofollow">学研の教育力×スキマ時間学習で資格合格へ！【Shikaku Pass】</a>
+<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BISV4+13AMPE+373C+TRVYQ" alt="">
 
 ## まとめ
 

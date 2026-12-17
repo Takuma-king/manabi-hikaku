@@ -2,6 +2,7 @@
 title: "保育士試験の勉強法は？筆記9科目と実技試験の進め方"
 description: "保育士試験の筆記試験（9科目・科目別合格の持ち越し）と実技試験の仕組み、勉強時間の目安を整理します。受験資格に要件がある点や、独学でつまずきやすい実技対策も紹介します。"
 pubDate: 2026-12-10
+updatedDate: 2026-12-17
 draft: false
 tags: ["資格", "保育士", "独学"]
 ---
@@ -72,6 +73,12 @@ tags: ["資格", "保育士", "独学"]
 
 こうした状態が続く場合は、通信講座などの利用も選択肢に入ります。
 資格の通信講座の探し方については、[資格サブスク比較の記事](/posts/shikaku-subscription-hikaku/)も参考にしてください。
+
+保育士については、学研のオンライン講座「Shikaku Pass」に、筆記9科目と実技試験の対策が入った全科目セットがあります。
+料金と内容は[Shikaku Passのガイド記事](/posts/shikaku-pass-guide/)で整理しています。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BISV4+13AMPE+373C+TRVYQ" rel="nofollow">学研の教育力×スキマ時間学習で資格合格へ！【Shikaku Pass】</a>
+<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BISV4+13AMPE+373C+TRVYQ" alt="">
 
 ## まとめ
 
