@@ -2,6 +2,7 @@
 title: 'TOPIK（韓国語能力試験）の勉強法｜IとIIの違いと、級が決まる仕組み'
 description: 'TOPIK（韓国語能力試験）の勉強法を整理します。TOPIK IとIIの違い、点数で級が決まる仕組みと合格基準、日本での受験料、語彙・聞き取り・筆記の進め方です。'
 pubDate: 2026-12-06
+updatedDate: 2026-12-21
 draft: false
 tags: ['韓国語', 'TOPIK', '語学']
 ---
@@ -55,6 +56,10 @@ TOPIK IIには、作文を含む筆記があります。短い文章を決まっ
 ## 教室を使う場面
 
 独学で進められる試験ですが、筆記の添削と、話す練習は一人では確保しにくい部分です。韓国語教室を使うと、この2つを補えます。全国に教室がありオンラインにも対応するK Villageについては、[K Villageの紹介記事](/posts/k-village-guide/)で料金と内容を整理しています。
+
+マンツーマンで受けたい場合は、K-Francも選択肢です。レッスン料は1回3,300円（60分・税込）で、このほかに月間サポート費3,300円と入会金29,700円がかかります。通学のほかオンラインでも受講でき、無料体験レッスンがあります。
+
+<a href="//af.moshimo.com/af/c/click?a_id=6009698&p_id=5308&pc_id=13178&pl_id=65076" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>無料体験レッスン実施中！韓国語教室K-Franc</a><img src="//i.moshimo.com/af/i/impression?a_id=6009698&p_id=5308&pc_id=13178&pl_id=65076" width="1" height="1" style="border:none;" loading="lazy">
 
 ## まとめ
 

@@ -2,7 +2,7 @@
 title: "英語のスピーキングを一人で練習する方法｜独り言とシャドーイングの進め方"
 description: "英語のスピーキングは、一人の練習でも鍛えられます。独り言英会話、音読、シャドーイング、口頭英作文など、自宅でできる練習法の進め方と、一人練習の限界への対処を整理します。"
 pubDate: 2026-11-24
-updatedDate: 2026-11-25
+updatedDate: 2026-12-21
 draft: false
 tags: ["英語学習", "スピーキング", "オンライン英会話", "社会人の学び直し"]
 ---
@@ -96,6 +96,10 @@ tags: ["英語学習", "スピーキング", "オンライン英会話", "社会
 
 会話の場として使うなら、[ディアトークの紹介記事](/posts/deartalk-guide/)のようなコーチング型のサービスもあります。
 また、レッスンを続ける工夫については、[オンライン英会話が続かない理由と工夫の記事](/posts/online-eikaiwa-tsuzukanai/)でも整理しています。
+
+発音そのものを直したい場合は、発音矯正に絞ったサービスもあります。speekは、音声学にもとづいて発音を教えるオンライン専門の発音矯正スクールです。トライアルレッスンは有料で、入会時に割引される仕組みです。本科コースは総額が大きくなるため、料金と条件は公式サイトで確認してから検討してください。
+
+<a href="//af.moshimo.com/af/c/click?a_id=6009698&p_id=4940&pc_id=13178&pl_id=65056" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>speek（発音矯正スクール）のトライアルレッスン</a><img src="//i.moshimo.com/af/i/impression?a_id=6009698&p_id=4940&pc_id=13178&pl_id=65056" width="1" height="1" style="border:none;" loading="lazy">
 
 アプリで練習を進める方法もあります。
 [スタディサプリENGLISHの紹介記事](/posts/studysapuri-english-guide/)で、アプリ学習の進め方を紹介しています。
