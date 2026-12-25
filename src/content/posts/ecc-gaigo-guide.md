@@ -73,3 +73,9 @@ ECC外語学院の特徴は、対面で学べる環境と、日本人講師と�
 
 英検の対策については、[英検の勉強法](/posts/eiken-study-guide/)と[旺文社 英検ネットドリル](/posts/eiken-net-drill-guide/)も参考にしてください。
 オンライン英会話との料金の違いは、[オンライン英会話の料金比較](/posts/online-eikaiwa-ryokin-hikaku/)で整理しています。
+
+## 公式サイトで確認する
+
+無料体験レッスンの申し込みと、最新の料金・コースの確認は公式サイトからできます。
+
+<a href="https://t.afi-b.com/visit.php?a=o121049-k426894o&p=T843839D" rel="nofollow">ECC外語学院</a><img src="https://t.afi-b.com/lead/o121049/T843839D/k426894o" width="1" height="1" style="border:none;" />

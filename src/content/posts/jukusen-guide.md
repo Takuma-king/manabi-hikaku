@@ -130,3 +130,9 @@ tags: ["学習塾", "保護者向け", "子どもの学習"]
 資料と体験授業で確かめながら進めていきましょう。
 
 申し込み前に確認したい項目は、[子どもの塾選びで失敗しないための確認ポイント](/posts/juku-erabi-checkpoints/)でも整理しています。
+
+## 公式サイトで確認する
+
+地域の塾の検索や、資料請求・体験授業の相談は公式サイトからできます。
+
+<a href="https://t.afi-b.com/visit.php?a=S15073Y-U492762u&p=T843839D" rel="nofollow">塾選びなら塾選</a><img src="https://t.afi-b.com/lead/S15073Y/T843839D/U492762u" width="1" height="1" style="border:none;" />
