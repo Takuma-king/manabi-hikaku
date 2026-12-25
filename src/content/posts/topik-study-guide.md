@@ -59,7 +59,7 @@ TOPIK IIには、作文を含む筆記があります。短い文章を決まっ
 
 マンツーマンで受けたい場合は、K-Francも選択肢です。レッスン料は1回3,300円（60分・税込）で、このほかに月間サポート費3,300円と入会金29,700円がかかります。通学のほかオンラインでも受講でき、無料体験レッスンがあります。
 
-<a href="//af.moshimo.com/af/c/click?a_id=6009698&p_id=5308&pc_id=13178&pl_id=65076" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>無料体験レッスン実施中！韓国語教室K-Franc</a><img src="//i.moshimo.com/af/i/impression?a_id=6009698&p_id=5308&pc_id=13178&pl_id=65076" width="1" height="1" style="border:none;" loading="lazy">
+<a href="//af.moshimo.com/af/c/click?a_id=6023914&p_id=5308&pc_id=14476&pl_id=69442" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>無料体験レッスン実施中！韓国語教室K-Franc</a><img src="//i.moshimo.com/af/i/impression?a_id=6023914&p_id=5308&pc_id=14476&pl_id=69442" width="1" height="1" style="border:none;" loading="lazy">
 
 ## まとめ
 

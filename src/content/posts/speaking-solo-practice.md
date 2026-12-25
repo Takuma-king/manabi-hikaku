@@ -99,7 +99,7 @@ tags: ["英語学習", "スピーキング", "オンライン英会話", "社会
 
 発音そのものを直したい場合は、発音矯正に絞ったサービスもあります。speekは、音声学にもとづいて発音を教えるオンライン専門の発音矯正スクールです。トライアルレッスンは有料で、入会時に割引される仕組みです。本科コースは総額が大きくなるため、料金と条件は公式サイトで確認してから検討してください。
 
-<a href="//af.moshimo.com/af/c/click?a_id=6009698&p_id=4940&pc_id=13178&pl_id=65056" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>speek（発音矯正スクール）のトライアルレッスン</a><img src="//i.moshimo.com/af/i/impression?a_id=6009698&p_id=4940&pc_id=13178&pl_id=65056" width="1" height="1" style="border:none;" loading="lazy">
+<a href="//af.moshimo.com/af/c/click?a_id=6023911&p_id=4940&pc_id=13178&pl_id=65056" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>speek（発音矯正スクール）のトライアルレッスン</a><img src="//i.moshimo.com/af/i/impression?a_id=6023911&p_id=4940&pc_id=13178&pl_id=65056" width="1" height="1" style="border:none;" loading="lazy">
 
 アプリで練習を進める方法もあります。
 [スタディサプリENGLISHの紹介記事](/posts/studysapuri-english-guide/)で、アプリ学習の進め方を紹介しています。
