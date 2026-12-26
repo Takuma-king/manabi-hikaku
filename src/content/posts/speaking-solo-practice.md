@@ -113,7 +113,7 @@ Speakは、AI英会話アプリです。
 続けない場合は、期間内に解約手続きをしてください。
 なお、上で紹介した発音矯正スクール「speek」とは別のサービスです。
 
-<a href="//af.moshimo.com/af/c/click?a_id=6009711&p_id=7231&pc_id=20741&pl_id=91093" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>AI英会話アプリ「Speak」の無料トライアル</a><img src="//i.moshimo.com/af/i/impression?a_id=6009711&p_id=7231&pc_id=20741&pl_id=91093" width="1" height="1" style="border:none;" loading="lazy">
+<a href="//af.moshimo.com/af/c/click?a_id=6023924&p_id=7231&pc_id=20741&pl_id=91093" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>AI英会話アプリ「Speak」の無料トライアル</a><img src="//i.moshimo.com/af/i/impression?a_id=6023924&p_id=7231&pc_id=20741&pl_id=91093" width="1" height="1" style="border:none;" loading="lazy">
 
 ## まとめ
 
